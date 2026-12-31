@@ -1,6 +1,6 @@
 module github.com/multiverse-os/cli
 
-go 1.19
+go 1.25.0
 
 replace (
 	github.com/multiverse-os/cli/data v0.1.0 => ./data
@@ -20,4 +20,4 @@ require github.com/multiverse-os/banner v0.1.0 // indirect
 
 //github.com/multiverse-os/banner/fonts/big v0.0.0-20231217224509-6c8731036547 // indirect
 //github.com/multiverse-os/banner/fonts/giant v0.0.0-20231217224509-6c8731036547 // indirect
-require golang.org/x/text v0.14.0 // indirect
+require golang.org/x/text v0.39.0 // indirect
